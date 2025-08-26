@@ -1,0 +1,8 @@
+tasks:
+  - init: npm install @wdio/cli --save-dev
+    command: npx wdio config
+
+vscode:
+  extensions:
+    - dbaeumer.vscode-eslint
+    - ms-playwright.playwright
